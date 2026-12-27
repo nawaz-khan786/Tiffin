@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "name": "Ghar Ka Swad",
+    "cuisine": "North Indian",
+    "price": 90,
+    "isVeg": true,
+    "rating": 4.5,
+    "area": "Vaishali Nagar",
+    "description": "Fresh homemade vegetarian meals.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Dal, Rice, Roti"},
+      {"day": "Tuesday", "meal": "Paneer, Roti"},
+      {"day": "Wednesday", "meal": "Rajma, Rice"},
+      {"day": "Thursday", "meal": "Mix Veg, Roti"},
+      {"day": "Friday", "meal": "Chole, Rice"},
+      {"day": "Saturday", "meal": "Aloo Paratha"},
+      {"day": "Sunday", "meal": "Special Thali"}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Maa Ki Rasoi",
+    "cuisine": "Rajasthani",
+    "price": 110,
+    "isVeg": true,
+    "rating": 4.8,
+    "area": "Mansarovar",
+    "description": "Traditional Rajasthani homemade food.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Dal Baati"},
+      {"day": "Tuesday", "meal": "Gatte Ki Sabzi"},
+      {"day": "Wednesday", "meal": "Kadhi Rice"},
+      {"day": "Thursday", "meal": "Sev Tamatar"},
+      {"day": "Friday", "meal": "Panchmel Dal"},
+      {"day": "Saturday", "meal": "Bajra Roti"},
+      {"day": "Sunday", "meal": "Special Thali"}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Healthy Tadka",
+    "cuisine": "Healthy Indian",
+    "price": 130,
+    "isVeg": true,
+    "rating": 4.6,
+    "area": "Malviya Nagar",
+    "description": "Healthy and balanced daily meals.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Moong Dal, Rice"},
+      {"day": "Tuesday", "meal": "Vegetable Khichdi"},
+      {"day": "Wednesday", "meal": "Palak Paneer"},
+      {"day": "Thursday", "meal": "Dal Roti"},
+      {"day": "Friday", "meal": "Veg Pulao"},
+      {"day": "Saturday", "meal": "Chana Salad"},
+      {"day": "Sunday", "meal": "Healthy Thali"}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Punjab Kitchen",
+    "cuisine": "Punjabi",
+    "price": 120,
+    "isVeg": false,
+    "rating": 4.4,
+    "area": "C-Scheme",
+    "description": "Authentic Punjabi homemade meals.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Dal Makhani"},
+      {"day": "Tuesday", "meal": "Chicken Curry"},
+      {"day": "Wednesday", "meal": "Chole Bhature"},
+      {"day": "Thursday", "meal": "Paneer Masala"},
+      {"day": "Friday", "meal": "Chicken Rice"},
+      {"day": "Saturday", "meal": "Rajma Chawal"},
+      {"day": "Sunday", "meal": "Special Thali"}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "South Spice",
+    "cuisine": "South Indian",
+    "price": 100,
+    "isVeg": true,
+    "rating": 4.3,
+    "area": "Jagatpura",
+    "description": "Fresh South Indian homemade meals.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Idli Sambar"},
+      {"day": "Tuesday", "meal": "Masala Dosa"},
+      {"day": "Wednesday", "meal": "Lemon Rice"},
+      {"day": "Thursday", "meal": "Curd Rice"},
+      {"day": "Friday", "meal": "Veg Uttapam"},
+      {"day": "Saturday", "meal": "Sambar Rice"},
+      {"day": "Sunday", "meal": "Special Meal"}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Delhi Tiffin House",
+    "cuisine": "North Indian",
+    "price": 95,
+    "isVeg": true,
+    "rating": 4.2,
+    "area": "Raja Park",
+    "description": "Everyday North Indian comfort food.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Dal Fry"},
+      {"day": "Tuesday", "meal": "Aloo Gobi"},
+      {"day": "Wednesday", "meal": "Kadhi Rice"},
+      {"day": "Thursday", "meal": "Paneer Bhurji"},
+      {"day": "Friday", "meal": "Chole Rice"},
+      {"day": "Saturday", "meal": "Paratha"},
+      {"day": "Sunday", "meal": "Special Thali"}
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mughlai Meals",
+    "cuisine": "Mughlai",
+    "price": 150,
+    "isVeg": false,
+    "rating": 4.7,
+    "area": "Adarsh Nagar",
+    "description": "Rich Mughlai-style homemade meals.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Chicken Korma"},
+      {"day": "Tuesday", "meal": "Veg Pulao"},
+      {"day": "Wednesday", "meal": "Chicken Biryani"},
+      {"day": "Thursday", "meal": "Dal Makhani"},
+      {"day": "Friday", "meal": "Mutton Curry"},
+      {"day": "Saturday", "meal": "Chicken Pulao"},
+      {"day": "Sunday", "meal": "Special Meal"}
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Annapurna Kitchen",
+    "cuisine": "Gujarati",
+    "price": 105,
+    "isVeg": true,
+    "rating": 4.5,
+    "area": "Bani Park",
+    "description": "Traditional Gujarati homemade food.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Gujarati Thali"},
+      {"day": "Tuesday", "meal": "Thepla"},
+      {"day": "Wednesday", "meal": "Dal Dhokli"},
+      {"day": "Thursday", "meal": "Khichdi"},
+      {"day": "Friday", "meal": "Kadhi Rice"},
+      {"day": "Saturday", "meal": "Handvo"},
+      {"day": "Sunday", "meal": "Special Thali"}
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Daily Dabba",
+    "cuisine": "Home Style",
+    "price": 85,
+    "isVeg": true,
+    "rating": 4.1,
+    "area": "Tonk Road",
+    "description": "Affordable daily homemade tiffin.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Dal Roti"},
+      {"day": "Tuesday", "meal": "Aloo Paratha"},
+      {"day": "Wednesday", "meal": "Rajma Rice"},
+      {"day": "Thursday", "meal": "Mix Veg"},
+      {"day": "Friday", "meal": "Chana Rice"},
+      {"day": "Saturday", "meal": "Pulao"},
+      {"day": "Sunday", "meal": "Special Thali"}
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Bengal Kitchen",
+    "cuisine": "Bengali",
+    "price": 140,
+    "isVeg": false,
+    "rating": 4.6,
+    "area": "Vidhyadhar Nagar",
+    "description": "Bengali-inspired homemade meals.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Fish Curry Rice"},
+      {"day": "Tuesday", "meal": "Veg Thali"},
+      {"day": "Wednesday", "meal": "Egg Curry"},
+      {"day": "Thursday", "meal": "Chicken Curry"},
+      {"day": "Friday", "meal": "Dal Rice"},
+      {"day": "Saturday", "meal": "Fish Thali"},
+      {"day": "Sunday", "meal": "Special Meal"}
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Healthy Home Meals",
+    "cuisine": "Healthy Indian",
+    "price": 125,
+    "isVeg": true,
+    "rating": 4.4,
+    "area": "Pratap Nagar",
+    "description": "Balanced homemade vegetarian meals.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Dal Khichdi"},
+      {"day": "Tuesday", "meal": "Veg Pulao"},
+      {"day": "Wednesday", "meal": "Paneer Roti"},
+      {"day": "Thursday", "meal": "Sprout Salad"},
+      {"day": "Friday", "meal": "Dal Rice"},
+      {"day": "Saturday", "meal": "Veg Thali"},
+      {"day": "Sunday", "meal": "Special Meal"}
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Desi Rasoi",
+    "cuisine": "Rajasthani",
+    "price": 115,
+    "isVeg": true,
+    "rating": 4.7,
+    "area": "Sodala",
+    "description": "Fresh traditional Rajasthani food.",
+    "weeklyMenu": [
+      {"day": "Monday", "meal": "Dal Baati"},
+      {"day": "Tuesday", "meal": "Gatte Ki Sabzi"},
+      {"day": "Wednesday", "meal": "Bajra Roti"},
+      {"day": "Thursday", "meal": "Kadhi Rice"},
+      {"day": "Friday", "meal": "Panchmel Dal"},
+      {"day": "Saturday", "meal": "Sev Tamatar"},
+      {"day": "Sunday", "meal": "Special Thali"}
+    ]
+  }
+]
